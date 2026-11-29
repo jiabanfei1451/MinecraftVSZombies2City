@@ -1,5 +1,5 @@
 9cad1ddce9e5a63143ba340c9520626b
-::res://::1795784183
+::res://::1795829184
 export_presets.cfg::TextFile::-1::1794755245::0::1::::<><><>0<>0<><>::
 LICENSE.txt::TextFile::-1::1787234512::0::1::::<><><>0<>0<><>::
 README.md::TextFile::-1::1789787767::0::1::::<><><>0<>0<><>::
@@ -34,7 +34,7 @@ Level_Text.json::JSON::-1::1781503399::0::1::::<><><>0<>0<><>::
 ::res://addons/::1792829887
 ::res://addons/butter_and_debug/::1787234513
 butter_and_debug.gd::GDScript::918928627778398431::1786875347::0::1::::<>EditorPlugin<><>0<>1<><>::
-Debug.cs::CSharpScript::8471753038852942410::1790244153::0::1::::<><><>0<>0<><>::
+Debug.cs::CSharpScript::8471753038852942410::1795790532::0::1::::<><><>0<>0<><>::
 plugin.cfg::TextFile::-1::1786875347::0::1::::<><><>0<>0<><>::
 ::res://addons/Godot_TouchAddons/::1792829882
 plugin.cfg::TextFile::-1::1781503399::0::1::::<><><>0<>0<><>::
@@ -69,7 +69,7 @@ Touch_Index.cs::CSharpScript::7268242969643000635::1790472391::0::1::::<><><>0<>
 ::res://addons/Godot_TouchAddons/Script/C Sharp/Enum/::1795222866
 Drag.cs::CSharpScript::3082384362472592079::1795222504::0::1::::<><><>0<>0<><>::
 ::res://addons/Godot_TouchAddons/Script/C Sharp/TouchButton/::1795222867
-TouchButton.cs::CSharpScript::8176566599936772321::1794735110::0::1::::TouchButton<>TouchPad<><>0<>0<><>::
+TouchButton.cs::CSharpScript::8176566599936772321::1795788379::0::1::::TouchButton<>TouchPad<><>0<>0<><>::
 TouchDragArea.cs::CSharpScript::3258359165428451608::1795222863::0::1::::TouchDragArea<>TouchPad<><>0<>0<><>::
 ::res://addons/Godot_TouchAddons/Theme/::1795314184
 Focus.tres::StyleBoxTexture::5310995359976570259::1781503399::0::1::::<><><>0<>0<><>::uid://bc45c8wivcpch::::res://addons/touch/img/button_pressed.png
@@ -97,7 +97,7 @@ jsondata.gd::GDScript::7415915245352587054::1787234513::0::1::::JsonData<>Data<>
 ::res://addons/save_or_load_data/Script/Csharp/::1790335267
 Data_For_CSharp.cs::CSharpScript::8209261836309880714::1790336951::0::1::::Data_For_CSharp<>Node<><>0<>0<><>::
 JSONData.cs::CSharpScript::8123038907773937091::1795267056::0::1::::JSONData<>Data_For_CSharp<><>0<>0<><>::
-LoadText.cs::CSharpScript::8071975684055725584::1795267054::0::1::::<><><>0<>0<><>::
+LoadText.cs::CSharpScript::8071975684055725584::1795788362::0::1::::<><><>0<>0<><>::
 ::res://android/::1790255366
 ::res://Animation/::1790928133
 ::res://Animation/Card/::1787409032
@@ -394,13 +394,13 @@ InputPosition.cs::CSharpScript::4723645387879993854::1793435972::0::1::::<>Node<
 ::res://Script/Engine/PVZEngine/::1792901112
 README.md::TextFile::-1::1792901112::0::1::::<><><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Main/::1792807772
-Level_Master_Script.cs::CSharpScript::8703991476539810848::1795609265::0::1::::<>Node2D<><>0<>0<><>::
+Level_Master_Script.cs::CSharpScript::8703991476539810848::1795789311::0::1::::<>Node2D<><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Static/::1795227401
 Get_GlobalNode.cs::CSharpScript::7149113295505985946::1795267080::0::1::::<><><>0<>0<><>::
-Summand.cs::CSharpScript::6644292653844266801::1795522820::0::1::::<><><>0<>0<><>::
+Summand.cs::CSharpScript::6644292653844266801::1795788395::0::1::::<><><>0<>0<><>::
 Summand_Data.cs::CSharpScript::931066553088703944::1795523238::0::1::::<><><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Static/Data/::1795326643
-Level_Script.cs::CSharpScript::8368002275872628365::1795607174::0::1::::<><><>0<>0<><>::
+Level_Script.cs::CSharpScript::8368002275872628365::1795787945::0::1::::<><><>0<>0<><>::
 PlayerData.cs::CSharpScript::7347213686848247798::1793887180::0::1::::<><><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Static/default/::1793195581
 LevelCheckdefault.cs::CSharpScript::981261890222538964::1793195981::0::1::::<><><>0<>0<><>::
@@ -426,27 +426,29 @@ TimeScale.cs::CSharpScript::2612020709165831786::1793953023::0::1::::<>Node<><>0
 ::res://Script/Engine/PVZEngine/Tools/Cheak/::1795227389
 Cheak.cs::CSharpScript::9193005783156453685::1795241417::0::1::::<><><>0<>0<><>::
 CheakGroup.cs::CSharpScript::2874469251428498379::1792816055::0::1::::<><><>0<>0<><>::
-::res://Script/Engine/PVZEngine/Tools/Enum/::1793151716
+::res://Script/Engine/PVZEngine/Tools/Enum/::1795787559
 Difficult.cs::CSharpScript::7411983425079644209::1792825684::0::1::::<><><>0<>0<><>::
 EventCardTag.cs::CSharpScript::1922659237125961137::1793150567::0::1::::<><><>0<>0<><>::
 IndexMode.cs::CSharpScript::5659799515309552849::1792813461::0::1::::<><><>0<>0<><>::
 ObjectType.cs::CSharpScript::6016381580759370473::1792828187::0::1::::<><><>0<>0<><>::
 PositionType.cs::CSharpScript::1547903587193525675::1792828520::0::1::::<><><>0<>0<><>::
+Prop.cs::CSharpScript::9130552284359826196::1795787363::0::1::::<><><>0<>0<><>::
 WaveTag.cs::CSharpScript::1030928671368394148::1792812967::0::1::::<><><>0<>0<><>::
 WhileMode.cs::CSharpScript::4541231633816173330::1792816151::0::1::::<><><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Tools/Object/::1794649043
 Audio_Plus.cs::CSharpScript::7659265008915977439::1792902947::0::1::::Audio_Plus<>AudioStreamPlayer<><>0<>0<><>::
-Card.cs::CSharpScript::1525588659692098356::1795267042::0::1::::<>Control<><>0<>0<><>::
-Lawn.cs::CSharpScript::8183457498510275267::1795267089::0::1::::<>ColorRect<><>0<>0<><>::
+Card.cs::CSharpScript::1525588659692098356::1795787650::0::1::::<>Control<><>0<>0<><>::
+Lawn.cs::CSharpScript::8183457498510275267::1795787982::0::1::::<>ColorRect<><>0<>0<><>::
 Light.cs::CSharpScript::4708982878186112455::1794658163::0::1::::<>Sprite2D<><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Tools/Object/Parent_component/::1792901214
 BulletData.cs::CSharpScript::4514462810085845539::1794645593::0::1::::<>Node2D<><>0<>0<><>::
-Equipment.cs::CSharpScript::2641278063240395980::1795315311::0::1::::<>Node2D<>uid://cs87xcexy6nl7<>0<>0<><>::
-LevelObject.cs::CSharpScript::2502114634598235055::1795606738::0::1::::<>Node2D<>uid://5pmb3whr0b70<>0<>0<><>::
-ObjectPhysics.cs::CSharpScript::8307915754954536961::1795328434::0::1::::<>Node2D<>uid://dwrrtr5iyf6yq<>0<>0<><>::
-::res://Script/Engine/PVZEngine/Tools/Struct/::1795253309
+Equipment.cs::CSharpScript::2641278063240395980::1795788403::0::1::::<>Node2D<>uid://cs87xcexy6nl7<>0<>0<><>::
+LevelObject.cs::CSharpScript::2502114634598235055::1795786934::0::1::::<>Node2D<>uid://5pmb3whr0b70<>0<>0<><>::
+ObjectPhysics.cs::CSharpScript::8307915754954536961::1795788404::0::1::::<>Node2D<>uid://dwrrtr5iyf6yq<>0<>0<><>::
+::res://Script/Engine/PVZEngine/Tools/Struct/::1795787559
 GlobalData.cs::CSharpScript::2622341801670959059::1794641304::0::1::::<><><>0<>0<><>::
 LawnSummandData.cs::CSharpScript::2588303643273045912::1795246577::0::1::::LawnSummandData<>Resource<><>0<>0<><>::
+LevelData.cs::CSharpScript::5247608547843662461::1795787893::0::1::::<><><>0<>0<><>::
 LightData.cs::CSharpScript::1435111229987063526::1795231520::0::1::::LightData<>Resource<><>0<>0<><>::
 ObjectID.cs::CSharpScript::4499571350049759498::1795328414::0::1::::ObjectID<>Resource<><>0<>0<><>::
 SaveSummandData.cs::CSharpScript::5723149340013606347::1795240617::0::1::::<><><>0<>0<><>::
@@ -454,18 +456,18 @@ SummandPositionData.cs::CSharpScript::3089872613119512063::1795264757::0::1::::S
 Vector2.cs::CSharpScript::4881104272360554799::1795262435::0::1::::<><><>0<>0<><>::
 Vector2i.cs::CSharpScript::673348027663558015::1795262479::0::1::::<><><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Tools/Struct/Save/::1795264637
-SaveGame.cs::CSharpScript::3723735213491655030::1795521382::0::1::::SaveGame<>Resource<><>0<>0<><>::
+SaveGame.cs::CSharpScript::3723735213491655030::1795788406::0::1::::SaveGame<>Resource<><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Tools/Struct/Save/SaveLevelVariant/::1795327756
 ObjectID.cs::CSharpScript::4499571350049759498::1795327782::0::1::::<><><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Tools/Struct/Save/SaveObject/::1795435399
-SaveLawnData.cs::CSharpScript::1160060859620406177::1795317437::0::1::::SaveLawnData<>Resource<><>0<>0<><>::
-SaveMonster.cs::CSharpScript::3232150999079590291::1795521364::0::1::::SaveMonster<>Resource<><>0<>0<><>::
+SaveLawnData.cs::CSharpScript::1160060859620406177::1795788411::0::1::::SaveLawnData<>Resource<><>0<>0<><>::
+SaveMonster.cs::CSharpScript::3232150999079590291::1795788414::0::1::::SaveMonster<>Resource<><>0<>0<><>::
 SaveResource.cs::CSharpScript::9160583802027537957::1795317321::0::1::::<>Resource<><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Tools/Tip/::1787234512
 Tip.cs::CSharpScript::6797413611954749527::1792827807::0::1::::<><><>0<>0<><>::
 ::res://Script/Level Script/::1792827053
 ::res://Script/Level Script/Level/::1787234512
-Preface.cs::CSharpScript::6455479465782605822::1795267072::0::1::::<>Node2D<><>0<>0<><>::
+Preface.cs::CSharpScript::6455479465782605822::1795788415::0::1::::<>Node2D<><>0<>0<><>::
 ::res://Script/Misc/::1792988243
 EvocationStar.cs::CSharpScript::1369572046189382684::1792988386::0::1::::<>Node2D<><>0<>0<><>::
 ::res://Script/Node/::1792826907
@@ -481,7 +483,7 @@ PlaceholderBlock.cs::CSharpScript::1584258581362719439::1787234512::0::1::::<>No
 ::res://Script/Object/Follow_Mouse/::1794641235
 Follow_Mouse.cs::CSharpScript::3999182523601935480::1794641235::0::1::::<>Control<><>0<>0<><>::
 ::res://Script/Object/Interactive Objects/::1789267639
-RedStone.cs::CSharpScript::6716014663697022615::1792815902::0::1::::<>Node2D<><>0<>0<><>::
+RedStone.cs::CSharpScript::6716014663697022615::1795787832::0::1::::<>Node2D<><>0<>0<><>::
 ::res://Script/Object/Level_Object/::1792812118
 ::res://Script/Object/Level_Object/equipment/::1792901214
 ::res://Script/Object/Level_Object/equipment/Furnace/::1789265533
@@ -494,7 +496,7 @@ Obsidian.cs::CSharpScript::1594830156827223964::1792815252::0::1::::<>Node2D<><>
 Transmitter.cs::CSharpScript::4221130590334110507::1795606857::0::1::::<>Node2D<><>0<>0<><>::
 ::res://Script/Object/Level_Object/Monster/::1787234512
 ::res://Script/Object/Level_Object/Monster/Zombies/::1787234512
-Zombies.cs::CSharpScript::3848678852022312103::1795570298::0::1::::<>Node2D<><>0<>0<><>::
+Zombies.cs::CSharpScript::3848678852022312103::1795788417::0::1::::<>Node2D<><>0<>0<><>::
 ::res://Script/Object/Shoot/::1792827088
 ::res://Script/Object/Shoot/Arrow/::1787234512
 Arrow.cs::CSharpScript::6821559535283637831::1793193203::0::1::::<>Node2D<><>0<>0<><>::
@@ -505,8 +507,8 @@ TweenType.cs::CSharpScript::5073161221618513037::1787234512::0::1::::<><><>0<>0<
 ::res://Script/Object/Type/class/::1791120932
 Vector2.cs::CSharpScript::6506234712883862624::1791121803::0::1::::<><><>0<>0<><>::
 ::res://Script/Object/UIObject/::1792843563
-Equipmentcapable.cs::CSharpScript::5343328149277894831::1795231571::0::1::::<>TextureRect<><>0<>0<><>::
-ShowEquipment.cs::CSharpScript::3017515752335759029::1792815847::0::1::::<>TextureRect<><>0<>0<><>::
+Equipmentcapable.cs::CSharpScript::5343328149277894831::1795787770::0::1::::<>TextureRect<><>0<>0<><>::
+ShowEquipment.cs::CSharpScript::3017515752335759029::1795787823::0::1::::<>TextureRect<><>0<>0<><>::
 ::res://Script/Server/::1792830021
 ::res://Script/Server/Easy-TCP-LAN/::1793286065
 README.md::TextFile::-1::1792830005::0::1::::<><><>0<>0<><>::
@@ -532,10 +534,10 @@ TipUI.cs::CSharpScript::139519883759191553::1792829093::0::1::::<>Control<><>0<>
 LevelUi.cs::CSharpScript::5586658897556311230::1793956543::0::1::::<>CanvasLayer<><>0<>0<><>::
 ::res://Script/UI/Level/Menu/::1790429119
 Add_Speed_Button.cs::CSharpScript::7035870374160089161::1793952831::0::1::::<>TouchPad<><>0<>0<><>::
-Draft.cs::CSharpScript::8236881262110149456::1793438457::0::1::::<>Control<><>0<>0<><>::
-LevelUiMenu.cs::CSharpScript::4693101469024335669::1795234895::0::1::::<>Control<><>0<>0<><>::
+Draft.cs::CSharpScript::8236881262110149456::1795787812::0::1::::<>Control<><>0<>0<><>::
+LevelUiMenu.cs::CSharpScript::4693101469024335669::1795787837::0::1::::<>Control<><>0<>0<><>::
 ::res://Script/UI/Object/::1795223311
-VisibleOnScreenNotifier2d.cs::CSharpScript::9011318562334061107::1795223836::0::1::::<>VisibleOnScreenNotifier2D<><>0<>0<><>::
+VisibleOnScreenNotifier2d.cs::CSharpScript::9011318562334061107::1795788419::0::1::::<>VisibleOnScreenNotifier2D<><>0<>0<><>::
 ::res://Script/UI/Object/Bar/::1788609997
 ValueBar.cs::CSharpScript::7196399307052863977::1792815654::0::1::::<>Control<><>0<>0<><>::
 ::res://Script/UI/UserUI/::1793276399
@@ -655,7 +657,7 @@ canvas_group.gd::GDScript::7189259089458323926::1793437844::0::1::::<>CanvasGrou
 CharacterBody2d.cs::CSharpScript::8051230286718073102::1787234513::0::1::::<>CharacterBody2D<><>0<>0<><>::
 color_rect.gd::GDScript::3022502727379925242::1793935878::0::1::::<>ColorRect<><>0<>0<><>::
 Label.cs::CSharpScript::4681857250309562707::1791266564::0::1::::<>Label<><>0<>0<><>::
-Text.cs::CSharpScript::7802032043309559690::1795326144::0::1::::<>Node2D<><>0<>0<><>::
+Text.cs::CSharpScript::7802032043309559690::1795788421::0::1::::<>Node2D<><>0<>0<><>::
 text.gd::GDScript::5875523190243578619::1793952045::0::1::::<>Node2D<><>0<>0<><>::
 Text.tscn::PackedScene::6148640035267603440::1795228182::0::1::::<><><>0<>0<><>::uid://2sgut6k4shoy::::res://Object/Shadow.tscn<>uid://doq14fa58y378::::res://addons/Godot_TouchAddons/Script/C Sharp/TouchButton/TouchButton.cs<>uid://djfmlfakakora::::res://Test/Text.cs<>uid://dngvrsbfs6hx6::::res://Image/UI/Button/MOPUI/MOP_UI_Theme/MOP_UI2.tres<>uid://cfvu0ybwl3it::::res://Image/Light/light.png<>uid://cmegohxjbl1ju::::res://Image/UI/Button/MOPUI/MOP_UI_Theme/MOP_UI3.tres<>uid://l3pp73e46knh::::res://Image/UI/Button/MOPUI/MOP_UI_Theme/MOP_UI4.tres
 TouchPad.cs::CSharpScript::2877153408521139441::1790428393::0::1::::<>TouchPad<><>0<>0<><>::
@@ -708,7 +710,7 @@ Placeholder_Slot.tscn::PackedScene::5665452341062480981::1786875346::0::1::::<><
 Slot.tscn::PackedScene::2175362282179898844::1787234513::0::1::::<><><>0<>0<><>::uid://gfnhkojwnb7r::::res://Image/UI/Slot/energy_slot.png<>uid://uio24h2cxw7n::::res://Script/UI/Level/Card/Selected_slot.cs<>uid://drufi2oet6818::::res://Font/minecraft_font.ttf<>uid://cmynf4hbibom4::::res://UI/card/Placeholder_Slot.tscn<>uid://bi8ybqmyyi4wv::::res://Script/Object/UIObject/ShowEquipment.cs
 ::res://UI/LevelUI/::1793001103
 draft.tscn::PackedScene::5996097188188534204::1793001103::0::1::::<><><>0<>0<><>::uid://dpmah3815n7ea::::res://Script/UI/Level/Menu/Draft.cs<>uid://dd8fvsjugqam6::::res://Image/UI/pickaxe.png<>uid://cmegohxjbl1ju::::res://Image/UI/Button/MOPUI/MOP_UI_Theme/MOP_UI3.tres<>uid://d1p6irqo1kmry::::res://Image/UI/Button/MOPUI/MOP_UI_Theme/MOP_UI5.tres<>uid://dxcwm5rs1tc5b::::res://addons/Godot_TouchAddons/Script/C Sharp/TouchPad.cs<>uid://dheg8f4rhxhut::::res://Script/Engine/PVZEngine/Tools/Object/Audio_Plus.cs
-StarCard.cs::CSharpScript::167014427917925731::1795231545::0::1::::<>Control<><>0<>0<><>::
+StarCard.cs::CSharpScript::167014427917925731::1795787740::0::1::::<>Control<><>0<>0<><>::
 信息显示.tscn::PackedScene::6058923495547520360::1788738045::0::1::::<><><>0<>0<><>::uid://drufi2oet6818::::res://Font/minecraft_font.ttf<>uid://dt5byxlnp24y5::::res://UI/Button/Meui/Theme/Meui.tres<>uid://uqq66r4x218a::::res://Image/UI/Button/MEUIV2/MEUI-hollow.png<>uid://ne4tp2rw342v::::res://Image/UI/Button/MEUIV2/MEUI.png<>uid://6q2ndb44igt7::::res://Sound/Souds/UI/UpspeedUI/Add_Speed.wav<>uid://gm0d0x8f0bfe::::res://Image/UI/Button/MEUIV2/UPspeed.png<>uid://q22uvnfslmrq::::res://Sound/Souds/UI/UpspeedUI/Recede_Speed.wav
 帧率显示.tscn::PackedScene::1119726808457164543::1781503399::0::1::::<><><>0<>0<><>::uid://drufi2oet6818::::res://Font/minecraft_font.ttf<>uid://bk3rlgjkx058q::::res://Script/UIscript/帧率显示.gd
 ::res://UI/TextLine/::1786875346

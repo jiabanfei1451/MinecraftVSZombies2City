@@ -3,6 +3,7 @@ using System.Linq;
 using System.IO;
 using Godot;
 using System.Collections.Generic;
+using System.Diagnostics;
 
 namespace DEBUG{
 	static class Data
@@ -41,10 +42,10 @@ namespace DEBUG{
         public static void PrintRich(params object[] what)
 		{
 			if (Data.Enable == true) {
-                GD.PrintRich(Get_Time());
+                GD.PrintRich(Get_Time(),GetStack());
 			    GD.PrintRich(what);
 			}
-            String sd = Get_Time();
+            String sd = Get_Time()+GetStack();
             foreach (var ds in what)
             {
                 sd += ds.ToString();
@@ -58,10 +59,10 @@ namespace DEBUG{
         public static void Print(params object[] what)
 		{
 			if (Data.Enable == true) {
-                GD.Print(Get_Time());
+                GD.Print(Get_Time(),GetStack());
 			    GD.Print(what);
 			}
-            String sd = Get_Time();
+            String sd = Get_Time()+GetStack();
             foreach (var ds in what)
             {
                 if (ds != null){
@@ -91,10 +92,10 @@ namespace DEBUG{
 		public static void PrintErr(params object[] what)
 		{
 			if (Data.Enable == true) {
-                GD.PrintErr(Get_Time());
+                GD.PrintErr(Get_Time(),GetStack());
                 GD.PrintErr(what);
 			}
-            String sd = Get_Time();
+            String sd = Get_Time()+GetStack();
             foreach (var ds in what)
             {
                 sd += ds.ToString();
@@ -118,6 +119,13 @@ namespace DEBUG{
             DateTime time = DateTime.Now;
             String Time = $"[{time.Hour}:{time.Minute}:{time.Second}:{time.Millisecond}]";
             return Time;
+        }
+        public static String GetStack()
+        {
+            StackFrame stackFrame = new(2);
+            System.Reflection.MethodBase Meth = stackFrame.GetMethod();
+            String St = $"[NameSpace:{Meth.DeclaringType.Namespace} Name:{Meth.DeclaringType.Name} Meth:{Meth.Name}] ";
+            return St;
         }
 	}
 }
