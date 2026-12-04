@@ -1,5 +1,5 @@
 9cad1ddce9e5a63143ba340c9520626b
-::res://::1795829184
+::res://::1796344242
 export_presets.cfg::TextFile::-1::1794755245::0::1::::<><><>0<>0<><>::
 LICENSE.txt::TextFile::-1::1787234512::0::1::::<><><>0<>0<><>::
 README.md::TextFile::-1::1789787767::0::1::::<><><>0<>0<><>::
@@ -34,7 +34,7 @@ Level_Text.json::JSON::-1::1781503399::0::1::::<><><>0<>0<><>::
 ::res://addons/::1792829887
 ::res://addons/butter_and_debug/::1787234513
 butter_and_debug.gd::GDScript::918928627778398431::1786875347::0::1::::<>EditorPlugin<><>0<>1<><>::
-Debug.cs::CSharpScript::8471753038852942410::1795790532::0::1::::<><><>0<>0<><>::
+Debug.cs::CSharpScript::8471753038852942410::1795836205::0::1::::<><><>0<>0<><>::
 plugin.cfg::TextFile::-1::1786875347::0::1::::<><><>0<>0<><>::
 ::res://addons/Godot_TouchAddons/::1792829882
 plugin.cfg::TextFile::-1::1781503399::0::1::::<><><>0<>0<><>::
@@ -71,11 +71,11 @@ Drag.cs::CSharpScript::3082384362472592079::1795222504::0::1::::<><><>0<>0<><>::
 ::res://addons/Godot_TouchAddons/Script/C Sharp/TouchButton/::1795222867
 TouchButton.cs::CSharpScript::8176566599936772321::1795788379::0::1::::TouchButton<>TouchPad<><>0<>0<><>::
 TouchDragArea.cs::CSharpScript::3258359165428451608::1795222863::0::1::::TouchDragArea<>TouchPad<><>0<>0<><>::
-::res://addons/Godot_TouchAddons/Theme/::1795314184
+::res://addons/Godot_TouchAddons/Theme/::1795829388
 Focus.tres::StyleBoxTexture::5310995359976570259::1781503399::0::1::::<><><>0<>0<><>::uid://bc45c8wivcpch::::res://addons/touch/img/button_pressed.png
-new_theme.tres::Theme::8653920670694525131::1795314184::0::1::::<><><>0<>0<><>::uid://ciadyrsksiodo::::res://addons/Godot_TouchAddons/Theme/nolan.tres<>uid://c4ffe4u1spmqk::::res://addons/Godot_TouchAddons/Theme/per.tres
+new_theme.tres::Theme::8653920670694525131::1795829388::0::1::::<><><>0<>0<><>::uid://ciadyrsksiodo::::res://addons/Godot_TouchAddons/Theme/nolan.tres<>uid://c4ffe4u1spmqk::::res://addons/Godot_TouchAddons/Theme/per.tres
 nolan.tres::StyleBoxTexture::5334578047704649036::1781503399::0::1::::<><><>0<>0<><>::uid://bololgfrudwwn::::res://addons/touch/img/button_2.png
-PadButton.tres::Theme::5986597351519488132::1795222943::0::1::::<><><>0<>0<><>::
+PadButton.tres::Theme::5986597351519488132::1795829388::0::1::::<><><>0<>0<><>::
 per.tres::StyleBoxTexture::6818952005078113586::1781503399::0::1::::<><><>0<>0<><>::uid://bc45c8wivcpch::::res://addons/touch/img/button_pressed.png
 ::res://addons/Godot_TouchAddons/tsch/::1787234513
 功能测试.gd::GDScript::8548157425982737674::1781503399::0::1::::touchBar<>Panel<>uid://bvgyfyblhy6wr<>0<>1<><>::
@@ -221,11 +221,11 @@ MOP_UI4.svg::DPITexture::4417431884901103872::1786875346::1786875379::1::::<><><
 MOP_UI5.svg::DPITexture::230774745448040974::1786875346::1786875379::1::::<><><>0<>0<>761a6b32753bdcfc03028738c1650641<>res://.godot/imported/MOP_UI5.svg-cb0b02f77b2404d9165fb207272924fd.dpitex::
 MOP_UI.svg::DPITexture::3990216636615155676::1786875346::1786875379::1::::<><><>0<>0<>71f41fe5d4f4b21fdf25b1256e05cea4<>res://.godot/imported/MOP_UI.svg-01f3c56d94ee9afb62714e41f95b5d34.dpitex::
 MOP_UI.tscn::PackedScene::3439214266792791970::1786875346::0::1::::<><><>0<>0<><>::uid://bw35jxqx8msf1::::res://Image/UI/Button/MOPUI/MOP_UI.svg
-::res://Image/UI/Button/MOPUI/MOP_UI_Theme/::1795314184
+::res://Image/UI/Button/MOPUI/MOP_UI_Theme/::1795829388
 MOP_UI2.tres::StyleBoxTexture::8085409647460127297::1786875346::0::1::::<><><>0<>0<><>::uid://ddiarwgdp2c5h::::res://Image/UI/Button/MOPUI/MOP_UI2.svg
 MOP_UI3.tres::StyleBoxTexture::5623754708734767606::1792996274::0::1::::<><><>0<>0<><>::uid://bqcf8vara2mq3::::res://Image/UI/Button/MOPUI/MOP_UI3.svg
 MOP_UI4.tres::StyleBoxTexture::830819123155554481::1793277287::0::1::::<><><>0<>0<><>::uid://b363ptfncfdrk::::res://Image/UI/Button/MOPUI/MOP_UI4.svg
-MOP_UI5.tres::StyleBoxTexture::9017035083391112634::1795314184::0::1::::<><><>0<>0<><>::
+MOP_UI5.tres::StyleBoxTexture::9017035083391112634::1795829388::0::1::::<><><>0<>0<><>::
 MOP_UI.tres::StyleBoxTexture::1017043484140874277::1786875346::0::1::::<><><>0<>0<><>::uid://bw35jxqx8msf1::::res://Image/UI/Button/MOPUI/MOP_UI.svg
 new_theme.tres::Theme::5726561289722877653::1786875346::0::1::::<><><>0<>0<><>::uid://d1p6irqo1kmry::::res://Image/UI/Button/MOPUI/MOP_UI_Theme/MOP_UI5.tres
 ::res://Image/UI/Button/simplified UI/::1787231796
@@ -359,13 +359,9 @@ Zombies.tres::Resource/ObjectID::8335781522539525230::1795247751::0::1::::<><><>
 node_2d.tscn::PackedScene::1343959665699051387::1787234512::0::1::::<><><>0<>0<><>::uid://dqjyi5ho283vs::::res://Sound/Souds/闲的/obj_w5rDlsOJwrLDjj7CmsOj_77406153694_2722_c4b0_5f43_c0e1aea1fb040fae63a676a17b5f13f0.mp3<>uid://c4awxuaehlx4y::::res://Object/素材图/精灵图/发射器.png<>uid://b5wrq8e5edxet::::res://Object/素材图/Default-ParticleSystem.png<>uid://ctigd63pm34c1::::res://Object/素材图/精灵图/僵尸.png<>res://Scene/三叉戟.gd
 Thank List.tscn::PackedScene::2957420661777552357::1786875346::0::1::::<><><>0<>0<><>::uid://dxcwm5rs1tc5b::::res://addons/touch/Script/C Sharp/TouchPad.cs<>uid://cfx6chamlduit::::res://Shader/渐变.gdshader
 主菜单.tscn::PackedScene::528941857401787136::1794747524::0::1::::<><><>0<>0<><>::uid://dcd4ckp07ay2g::::res://Image/memu/菜单.png<>uid://dunb2d7myicw0::::res://Image/memu/退出.png<>uid://bmo5g5hub7otd::::res://Image/memu/开始.png<>uid://bff0xexbfcim0::::res://Image/memu/设置.png<>uid://drufi2oet6818::::res://Font/minecraft_font.ttf<>uid://yh1ae6atm70e::::res://Image/memu/音乐室.png
-::res://Scene/Debug/::1786875346
-::res://Scene/Debug/Create_Level/::1787234512
-buttonID.tscn::PackedScene::8182796826675073983::1781503399::0::1::::<><><>0<>0<><>::uid://cgc08jpp6c3gd::::res://Script/Debug/Create_Level/button_id.gd<>uid://ksviukp2es5u::::res://Script/Debug/Create_Level/Delete_array.gd<>uid://bqpglhpcagmg1::::res://Script/Debug/Create_Level/upValue.gd<>uid://cbdfqii0gkfqu::::res://Script/Debug/Create_Level/downValue.gd
-Create_Level.tscn::PackedScene::2561700295253577493::1787234512::0::1::::<><><>0<>0<><>::uid://bb0v7302snxeo::::res://Script/Debug/Create_Level/Level_save.gd<>uid://ddwlbm7hrvbl3::::res://addons/save_or_load_data/Script/jsondata.gd<>uid://bnlxyea681gyw::::res://Scene/Debug/Create_Level/load.gd<>uid://dxovffsca2jsd::::res://Font/HarmonyOS Sans/HarmonyOS_Sans/HarmonyOS_Sans_Black.ttf<>uid://b6l7ufveabdsd::::res://Font/HarmonyOS Sans/HarmonyOS_Sans_SC/HarmonyOS_Sans_SC_Black.ttf<>uid://cnw62b4r1d27t::::res://Script/Debug/Create_Level/add_array.gd<>uid://bd1sjac84urug::::res://Script/Debug/Create_Level/Node_array.gd<>uid://cudy5vxqj01vk::::res://Script/Debug/Create_Level/back.gd<>uid://dts1cnu27t3u4::::res://Script/Debug/Create_Level/monster_value.gd<>uid://dsrrc8jgjqxag::::res://Script/Debug/Create_Level/wave.gd<>uid://j2neg6tila52::::res://Script/Debug/Create_Level/imagePath.gd<>uid://cwu8jbqqgy7ab::::res://Script/Debug/Create_Level/HouseimagePath.gd<>uid://drufi2oet6818::::res://Font/minecraft_font.ttf<>uid://dpibvunih4cbi::::res://Script/Debug/Create_Level/bgmid.gd<>uid://celtcclot7v0k::::res://Script/Debug/Create_Level/Preview.gd<>uid://du8nnxd3dtnem::::res://Script/Debug/Create_Level/information.gd<>uid://bl4uflah75uso::::res://Script/Debug/Create_Level/Set_Scale.gd<>uid://b57e3noj7juhe::::res://Script/Debug/Create_Level/file_dialog.gd
-MonsterSeed_Button.tscn::PackedScene::2703302765898392286::1786875346::0::1::::<><><>0<>0<><>::
-MonsterValue_Button.tscn::PackedScene::1785495807243615224::1781503399::0::1::::<><><>0<>0<><>::uid://c87llvew7hjj7::::res://Script/Debug/Create_Level/monster_value_button.gd
-Wave_Button.tscn::PackedScene::7734317026513795751::1781503399::0::1::::<><><>0<>0<><>::uid://cjtwq320iuujg::::res://Script/Debug/Create_Level/wave_button.gd<>uid://b6b0v11prf283::::res://Script/Debug/Create_Level/Boolbutton.gd
+::res://Scene/Debug/::1795829868
+CreateLevel.tscn::PackedScene::4622386387995099398::1795829868::0::1::::<><><>0<>0<><>::
+::res://Scene/Debug/Create_Level/::1795829363
 ::res://Scene/Debug/Placeholder/::1787234512
 Placeholder_Block.tscn::PackedScene::4068741663156831338::1787234512::0::1::::<><><>0<>0<><>::uid://wtorir0orqjv::::res://Script/Object/Auto_Free/PlaceholderBlock.cs
 ::res://Scene/Level/::1795327132
@@ -393,12 +389,12 @@ InputPosition.cs::CSharpScript::4723645387879993854::1793435972::0::1::::<>Node<
 ::res://Script/Engine/::1792816461
 ::res://Script/Engine/PVZEngine/::1792901112
 README.md::TextFile::-1::1792901112::0::1::::<><><>0<>0<><>::
-::res://Script/Engine/PVZEngine/Main/::1792807772
-Level_Master_Script.cs::CSharpScript::8703991476539810848::1795789311::0::1::::<>Node2D<><>0<>0<><>::
+::res://Script/Engine/PVZEngine/Main/::1795829868
+Level_Master_Script.cs::CSharpScript::8703991476539810848::1795834571::0::1::::<>Node2D<><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Static/::1795227401
 Get_GlobalNode.cs::CSharpScript::7149113295505985946::1795267080::0::1::::<><><>0<>0<><>::
-Summand.cs::CSharpScript::6644292653844266801::1795788395::0::1::::<><><>0<>0<><>::
-Summand_Data.cs::CSharpScript::931066553088703944::1795523238::0::1::::<><><>0<>0<><>::
+Summand.cs::CSharpScript::6644292653844266801::1795829864::0::1::::<><><>0<>0<><>::
+Summand_Data.cs::CSharpScript::931066553088703944::1795836346::0::1::::<><><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Static/Data/::1795326643
 Level_Script.cs::CSharpScript::8368002275872628365::1795787945::0::1::::<><><>0<>0<><>::
 PlayerData.cs::CSharpScript::7347213686848247798::1793887180::0::1::::<><><>0<>0<><>::
@@ -412,7 +408,7 @@ DESEncrypt.cs::CSharpScript::6481215556005514576::1795322072::0::1::::<><><>0<>0
 WindowTool.cs::CSharpScript::7231944705404351034::1792828095::0::1::::<><><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Tools/::1795240523
 NodeData.cs::CSharpScript::4117549685754732528::1795272361::0::1::::<><><>0<>0<><>::
-Object_List.cs::CSharpScript::7815440728673115111::1795610045::0::1::::<>Node<><>0<>0<><>::
+Object_List.cs::CSharpScript::7815440728673115111::1795832961::0::1::::<>Node<><>0<>0<><>::
 Random.cs::CSharpScript::1119255272998757545::1792813448::0::1::::<><><>0<>0<><>::
 ResourceScene.cs::CSharpScript::2675988072583328269::1795267062::0::1::::<><><>0<>0<><>::
 ResourceShader.cs::CSharpScript::1695429567449533631::1795267051::0::1::::<><><>0<>0<><>::
@@ -444,7 +440,7 @@ Light.cs::CSharpScript::4708982878186112455::1794658163::0::1::::<>Sprite2D<><>0
 BulletData.cs::CSharpScript::4514462810085845539::1794645593::0::1::::<>Node2D<><>0<>0<><>::
 Equipment.cs::CSharpScript::2641278063240395980::1795788403::0::1::::<>Node2D<>uid://cs87xcexy6nl7<>0<>0<><>::
 LevelObject.cs::CSharpScript::2502114634598235055::1795786934::0::1::::<>Node2D<>uid://5pmb3whr0b70<>0<>0<><>::
-ObjectPhysics.cs::CSharpScript::8307915754954536961::1795788404::0::1::::<>Node2D<>uid://dwrrtr5iyf6yq<>0<>0<><>::
+ObjectPhysics.cs::CSharpScript::8307915754954536961::1795834746::0::1::::<>Node2D<>uid://dwrrtr5iyf6yq<>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Tools/Struct/::1795787559
 GlobalData.cs::CSharpScript::2622341801670959059::1794641304::0::1::::<><><>0<>0<><>::
 LawnSummandData.cs::CSharpScript::2588303643273045912::1795246577::0::1::::LawnSummandData<>Resource<><>0<>0<><>::
@@ -458,7 +454,7 @@ Vector2i.cs::CSharpScript::673348027663558015::1795262479::0::1::::<><><>0<>0<><
 ::res://Script/Engine/PVZEngine/Tools/Struct/Save/::1795264637
 SaveGame.cs::CSharpScript::3723735213491655030::1795788406::0::1::::SaveGame<>Resource<><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Tools/Struct/Save/SaveLevelVariant/::1795327756
-ObjectID.cs::CSharpScript::4499571350049759498::1795327782::0::1::::<><><>0<>0<><>::
+ObjectID.cs::CSharpScript::4499571350049759498::1795830252::0::1::::<><><>0<>0<><>::
 ::res://Script/Engine/PVZEngine/Tools/Struct/Save/SaveObject/::1795435399
 SaveLawnData.cs::CSharpScript::1160060859620406177::1795788411::0::1::::SaveLawnData<>Resource<><>0<>0<><>::
 SaveMonster.cs::CSharpScript::3232150999079590291::1795788414::0::1::::SaveMonster<>Resource<><>0<>0<><>::
@@ -467,7 +463,7 @@ SaveResource.cs::CSharpScript::9160583802027537957::1795317321::0::1::::<>Resour
 Tip.cs::CSharpScript::6797413611954749527::1792827807::0::1::::<><><>0<>0<><>::
 ::res://Script/Level Script/::1792827053
 ::res://Script/Level Script/Level/::1787234512
-Preface.cs::CSharpScript::6455479465782605822::1795788415::0::1::::<>Node2D<><>0<>0<><>::
+Preface.cs::CSharpScript::6455479465782605822::1795833219::0::1::::<>Node2D<><>0<>0<><>::
 ::res://Script/Misc/::1792988243
 EvocationStar.cs::CSharpScript::1369572046189382684::1792988386::0::1::::<>Node2D<><>0<>0<><>::
 ::res://Script/Node/::1792826907
@@ -546,19 +542,19 @@ ValueBar.cs::CSharpScript::7196399307052863977::1792815654::0::1::::<>Control<><
 Menu.cs::CSharpScript::3830302112329912137::1794752100::0::1::::<>CanvasLayer<><>0<>0<><>::
 ::res://Script/UI/UserUI/Menu/Stop_Menu/::1793279668
 StopMenu.cs::CSharpScript::5875896356815321876::1794751488::0::1::::<>Control<><>0<>0<><>::
-::res://Shader/::1795314184
+::res://Shader/::1795829388
 3D2.gdshader::Shader::2975673264123008838::1781503399::0::1::::<><><>0<>0<><>::
 30.tres::VisualShader::2569139147757103630::1781503399::0::1::::<><><>0<>0<><>::
 new_shader.gdshader::Shader::4156777110415812385::1781503399::0::1::::<><><>0<>0<><>::
-Test.gdshader::Shader::6966003475138413270::1795314184::0::1::::<><><>0<>0<><>::
+Test.gdshader::Shader::6966003475138413270::1795829388::0::1::::<><><>0<>0<><>::
 不知道.gdshader::Shader::4864536150262054228::1781503399::0::1::::<><><>0<>0<><>::
 序2章.gdshader::Shader::255892052306912751::1781503399::0::1::::<><><>0<>0<><>::
-序章.gdshader::Shader::2575061823357626313::1795314184::0::1::::<><><>0<>0<><>::
+序章.gdshader::Shader::2575061823357626313::1795829388::0::1::::<><><>0<>0<><>::
 暗.tres::VisualShader::5718560051187948922::1781503399::0::1::::<><><>0<>0<><>::
 暗黑.gdshader::Shader::5292050274665110306::1781503399::0::1::::<><><>0<>0<><>::
 模糊.gdshader::Shader::6235272139657791828::1781503399::0::1::::<><><>0<>0<><>::
 渐变.gdshader::Shader::5173152440506826171::1781503399::0::1::::<><><>0<>0<><>::
-着色器2.0.gdshader::Shader::1591569192132238831::1795314184::0::1::::<><><>0<>0<><>::
+着色器2.0.gdshader::Shader::1591569192132238831::1795829388::0::1::::<><><>0<>0<><>::
 神秘着色器.tscn::PackedScene::5520748210227848234::1781503399::0::1::::<><><>0<>0<><>::uid://bcxm5lfsl83xt::::res://Shader/序章.gdshader<>uid://b0aucscsmmfg4::::res://icon.svg
 闪烁.gdshader::Shader::6777434100976898790::1781503399::0::1::::<><><>0<>0<><>::
 ::res://Shader/Add Color/::1787913633

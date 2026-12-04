@@ -4,6 +4,7 @@ using Godot;
 using PVZEngine.Module;
 using PVZEngine.Static;
 using PVZEngine.Enum;
+using System.Linq;
 namespace Level;
 /// <summary>
 /// 序章
@@ -19,8 +20,9 @@ public partial class Preface : Level_Master_Script
         await ToSignal(GetTree().CreateTimer(1),SceneTreeTimer.SignalName.Timeout);
         Summand.Data.Add_Wave(new()
         {
-            Add_ID = new(){Object_List.Get_ID("0", IndexMode.index),Object_List.Get_ID("1", IndexMode.index),Object_List.Get_ID("2", IndexMode.index)},
-            Number = 1
+            Add_ID = new(){Object_List.Get_ID("0", IndexMode.index),Object_List.Get_ID("1", IndexMode.index)},
+            Number = 20,
+            Weight_Summand = true
         });
         Summand.Data.Add_Wave(new()
         {
@@ -43,7 +45,6 @@ public partial class Preface : Level_Master_Script
             Number = 1
         });
         Summand.Data.random.Seed = 0;
-        await Summand.Data.Get_Weight();
         await ToSignal(GetTree().CreateTimer(1),SceneTreeTimer.SignalName.Timeout);
         DEBUG.Info.Print(Summand.Data.Summand_IDs.Count);
         Summand.Start_Summand();
